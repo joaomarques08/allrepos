@@ -1,0 +1,6 @@
+CREATE TABLE veiculos (
+    id BIGSERIAL PRIMARY KEY,
+    placa VARCHAR(255) NOT NULL,
+    modelo VARCHAR(255) NOT NULL,
+    ativo BOOLEAN NOT NULL
+);

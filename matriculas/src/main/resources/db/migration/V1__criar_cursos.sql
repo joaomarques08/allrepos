@@ -1,0 +1,7 @@
+CREATE TABLE cursos (
+    id BIGSERIAL PRIMARY KEY,
+    nome VARCHAR(255) NOT NULL,
+    turno VARCHAR(255) NOT NULL,
+    vagas INTEGER NOT NULL CHECK (vagas > 0),
+    ativo BOOLEAN NOT NULL
+);

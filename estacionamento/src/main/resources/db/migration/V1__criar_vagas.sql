@@ -1,0 +1,6 @@
+CREATE TABLE vagas (
+    id BIGSERIAL PRIMARY KEY,
+    numero VARCHAR(255) NOT NULL,
+    setor VARCHAR(255) NOT NULL,
+    ativo BOOLEAN NOT NULL
+);
